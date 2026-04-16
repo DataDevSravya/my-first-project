@@ -1,5 +1,5 @@
 # my-first-project
-"my very first GitHub repository"
+"my very first GitHub Repository"
 
 # My Awesome Project < Big Heading (H1)
 ## Features < Medium Heading (H2)
